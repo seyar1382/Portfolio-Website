@@ -1,19 +1,76 @@
-import reactLogo from "../assets/react.svg";
+// import reactLogo from "../assets/react.svg";
+import { useState } from "react";
+import { FiX, FiMenu } from "react-icons/fi";
 
 export default function Header() {
-  const texts = ["Home", "About", "Projects", "Services", "Contact"];
-  const navbarElements = texts.map((text) => (
+  const [isOpen, setIsOpen] = useState(false);
+
+  const navTexts = ["Home", "About", "Projects", "Services"];
+  const navbarElements = navTexts.map((text) => (
     <li key={text}>
-      <a href={`#${text.toLowerCase()}`}>{text}</a>
+      <a className="relative underlineNav" href={`#${text.toLowerCase()}`}>
+        {text}
+      </a>
+      <span className="hover-navLink"></span>
     </li>
   ));
   return (
-    <header className="flex justify-between items-center px-5 h-20 w-screen bg-slate-900">
+    <header className="flex fixed justify-between items-center px-5 md:px-10 lg:px-15 h-20 w-full bg-transparent">
       {/* left: logo, right: nav */}
-      <img className="w-10" src={reactLogo} alt="react logo" />
-      <nav>
-        <ul className="flex gap-2.5">{navbarElements}</ul>
+      {/* <img className="w-10" src={reactLogo} alt="react logo" /> */}
+      <p className="text-cyan-400 font-bold text-[16px] md:text-2xl lg:text-3xl">
+        MS | OMARI
+      </p>
+      <nav className="hidden md:flex">
+        <ul className="flex gap-5 lg:gap-10">{navbarElements}</ul>
       </nav>
+      <a
+        className="bg-blue-500 hidden md:block rounded-md text-[14px] px-4 py-2"
+        href="#contact"
+      >
+        Contact
+      </a>
+
+      <button
+        onClick={() => setIsOpen(!isOpen)}
+        aria-expanded={isOpen}
+        aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"}
+        className="relative text-2xl z-50 cursor-pointer md:hidden"
+      >
+        {isOpen ? <FiX className="z-50" /> : <FiMenu />}
+      </button>
+
+      {/* nav links */}
+      <div
+        aria-hidden={!isOpen}
+        className={`fixed inset-0 z-40 transition-opacity duration-300 ease-in-out motion-reduce:transition-none ${
+          isOpen ? "opacity-100" : "pointer-events-none opacity-0"
+        }`}
+      >
+        <nav
+          inert={!isOpen}
+          className={`absolute right-0 top-0 h-full w-4/5
+          max-w-sm bg-slate-900 backdrop-blur-2xl p-6
+          ${isOpen ? "translate-x-0" : "translate-x-full"}
+          transition-transform duration-300 ease-out motion-reduce:transition-none`}
+        >
+          <ul className="flex flex-col gap-5 mt-10">
+            {["Home", "About", "Projects", "Services", "Contact"].map(
+              (text) => (
+                <li className="rounded-sm bg-slate-800 w-full p-2" key={text}>
+                  <a
+                    className="relative underlineNav"
+                    onClick={() => setIsOpen(false)}
+                    href={`#${text.toLowerCase()}`}
+                  >
+                    {text}
+                  </a>
+                </li>
+              ),
+            )}
+          </ul>
+        </nav>
+      </div>
     </header>
   );
 }
