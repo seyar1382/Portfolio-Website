@@ -15,17 +15,22 @@ export default function Header() {
     </li>
   ));
   return (
-    <header className="flex fixed justify-between items-center px-5 md:px-10 lg:px-15 h-20 w-full bg-transparent">
+    <header className="flex bg-surface fixed justify-between items-center px-5 md:px-10 lg:px-15 h-20 w-full py-[clamp(1rem,5vw,5rem)]">
       {/* left: logo, right: nav */}
       {/* <img className="w-10" src={reactLogo} alt="react logo" /> */}
-      <p className="text-cyan-400 font-bold text-[16px] md:text-2xl lg:text-3xl">
+      {/* <p className="text-cyan-400 font-bold text-[16px] md:text-2xl lg:text-3xl">
         MS | OMARI
-      </p>
+      </p> */}
+      <a href="#home" className="text-[clamp(1rem,4vw,2.5rem)]">
+        MS{" "}
+        <span className="text-primary text-[clamp(.5rem,3.5vw,2rem)]">|</span>{" "}
+        Omari
+      </a>
       <nav className="hidden md:flex">
         <ul className="flex gap-5 lg:gap-10">{navbarElements}</ul>
       </nav>
       <a
-        className="bg-blue-500 hidden md:block rounded-md text-[14px] px-4 py-2"
+        className="bg-primary-hover hidden md:block rounded-md text-[14px] px-4 py-2"
         href="#contact"
       >
         Contact
@@ -40,7 +45,7 @@ export default function Header() {
         {isOpen ? <FiX className="z-50" /> : <FiMenu />}
       </button>
 
-      {/* nav links */}
+      {/* nav links for mobile*/}
       <div
         aria-hidden={!isOpen}
         className={`fixed inset-0 z-40 transition-opacity duration-300 ease-in-out motion-reduce:transition-none ${
@@ -50,14 +55,17 @@ export default function Header() {
         <nav
           inert={!isOpen}
           className={`absolute right-0 top-0 h-full w-4/5
-          max-w-sm bg-slate-900 backdrop-blur-2xl p-6
+          max-w-sm bg-surface backdrop-blur-2xl p-6
           ${isOpen ? "translate-x-0" : "translate-x-full"}
           transition-transform duration-300 ease-out motion-reduce:transition-none`}
         >
           <ul className="flex flex-col gap-5 mt-10">
             {["Home", "About", "Projects", "Services", "Contact"].map(
               (text) => (
-                <li className="rounded-sm bg-slate-800 w-full p-2" key={text}>
+                <li
+                  className="rounded-sm bg-surface-elevated w-full p-2"
+                  key={text}
+                >
                   <a
                     className="relative underlineNav"
                     onClick={() => setIsOpen(false)}
