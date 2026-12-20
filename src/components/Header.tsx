@@ -1,4 +1,3 @@
-// import reactLogo from "../assets/react.svg";
 import { useState } from "react";
 import { FiX, FiMenu } from "react-icons/fi";
 
@@ -15,12 +14,7 @@ export default function Header() {
     </li>
   ));
   return (
-    <header className="flex bg-surface fixed justify-between items-center px-5 md:px-10 lg:px-15 h-20 w-full py-[clamp(1rem,5vw,5rem)]">
-      {/* left: logo, right: nav */}
-      {/* <img className="w-10" src={reactLogo} alt="react logo" /> */}
-      {/* <p className="text-cyan-400 font-bold text-[16px] md:text-2xl lg:text-3xl">
-        MS | OMARI
-      </p> */}
+    <header className="flex bg-surface fixed z-20 justify-between items-center px-5 md:px-10 lg:px-15 h-20 w-full py-[clamp(1rem,5vw,3rem)]">
       <a href="#home" className="text-[clamp(1rem,4vw,2.5rem)]">
         MS{" "}
         <span className="text-primary text-[clamp(.5rem,3.5vw,2rem)]">|</span>{" "}
