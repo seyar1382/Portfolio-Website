@@ -1,7 +1,16 @@
 import profile from "../assets/profile.png";
 import Button from "./Button";
+import { useGSAP } from "@gsap/react";
+import gsap from "gsap";
 
 function HeroSection() {
+  useGSAP(() => {
+    gsap.fromTo(
+      ".stagger",
+      { y: 50, opacity: 0 },
+      { y: 0, opacity: 1, stagger: 0.2, duration: 1, ease: "power2.inOut" },
+    );
+  });
   const words = [
     "Designes",
     "Ideas",
@@ -13,12 +22,12 @@ function HeroSection() {
     "Code",
   ];
   return (
-    <section id="home" className="h-screen pt-10 overflow-hidden">
+    <section className="h-screen pt-10 overflow-hidden">
       <div className="text-primary mb-2.5 text-[14px]">Software Developer</div>
       <div className="flexBox flex-col gap-10 sm:flex-row">
         <div className="w-full flex flex-col gap-5 justify-center items-start">
           <h1 className="text-heading text-[clamp(1.5rem,5vw,5rem)] flex flex-col">
-            <span>
+            <span className="stagger">
               Shaping{" "}
               <span className="text-primary slide">
                 <span className="wrapper">
@@ -28,8 +37,8 @@ function HeroSection() {
                 </span>
               </span>
             </span>{" "}
-            <span>into Real Projects</span>
-            <span>that Deliver Results</span>
+            <span className="stagger">into Real Projects</span>
+            <span className="stagger">that Deliver Results</span>
           </h1>
           <p className="text-text text-[clamp(.7rem,3vw,2rem)]">
             I create beautiful, functional websites that help businesses stand

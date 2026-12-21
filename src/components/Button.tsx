@@ -1,5 +1,5 @@
 import clsx from "clsx";
-import { BsArrowRight } from "react-icons/bs";
+import { BsArrowDown, BsArrowRight } from "react-icons/bs";
 
 interface ButtonProps {
   text: string;
@@ -20,7 +20,7 @@ function Button({ text, hidden }: ButtonProps) {
       </span>
       {/* rotate the arrow 90 degrees on hover */}
       <span className="relative z-10 transition-all duration-300 group-hover:text-primary group-hover:rotate-90">
-        <BsArrowRight />
+        {hidden ? <BsArrowRight /> : <BsArrowDown className="animate-bounce" />}
       </span>
     </a>
   );

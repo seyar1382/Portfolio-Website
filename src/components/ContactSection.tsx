@@ -1,5 +1,9 @@
 function ContactSection() {
-  return <div className="h-screen">Contact Me</div>;
+  return (
+    <section id="contact" className="h-screen">
+      Contact Me
+    </section>
+  );
 }
 
 export default ContactSection;

@@ -1,5 +1,9 @@
 function ServicesSection() {
-  return <div className="h-screen">Services</div>;
+  return (
+    <section id="services" className="h-screen">
+      Services
+    </section>
+  );
 }
 
 export default ServicesSection;

@@ -15,8 +15,11 @@ export default function Header() {
     </li>
   ));
   return (
-    <header className="flex bg-surface fixed z-20 justify-between items-center px-5 md:px-10 lg:px-15 h-20 w-full py-[clamp(1rem,5vw,3rem)]">
-      <a href="#home" className="text-[clamp(1rem,4vw,2.5rem)] text-heading">
+    <header className="bg-background flex fixed z-20 justify-between items-center px-5 md:px-10 lg:px-15 h-20 w-full py-[clamp(1rem,5vw,3rem)]">
+      <a
+        href="#home"
+        className="text-[clamp(1rem,4vw,2.5rem)] text-heading hover:scale-105 transition-transform duration-300"
+      >
         MS{" "}
         <span className="text-primary text-[clamp(.5rem,3.5vw,2rem)]">|</span>{" "}
         Omari

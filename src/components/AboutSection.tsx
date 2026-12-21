@@ -1,5 +1,9 @@
 function AboutSection() {
-  return <div className="h-screen">About</div>;
+  return (
+    <section id="about" className="h-screen">
+      About
+    </section>
+  );
 }
 
 export default AboutSection;
