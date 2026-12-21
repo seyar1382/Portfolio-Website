@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { FiX, FiMenu } from "react-icons/fi";
+import Button from "./Button";
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
@@ -15,7 +16,7 @@ export default function Header() {
   ));
   return (
     <header className="flex bg-surface fixed z-20 justify-between items-center px-5 md:px-10 lg:px-15 h-20 w-full py-[clamp(1rem,5vw,3rem)]">
-      <a href="#home" className="text-[clamp(1rem,4vw,2.5rem)]">
+      <a href="#home" className="text-[clamp(1rem,4vw,2.5rem)] text-heading">
         MS{" "}
         <span className="text-primary text-[clamp(.5rem,3.5vw,2rem)]">|</span>{" "}
         Omari
@@ -23,12 +24,7 @@ export default function Header() {
       <nav className="hidden md:flex">
         <ul className="flex gap-5 lg:gap-10">{navbarElements}</ul>
       </nav>
-      <a
-        className="bg-primary-hover hidden md:block rounded-md text-[14px] px-4 py-2"
-        href="#contact"
-      >
-        Contact
-      </a>
+      <Button text="Contact" hidden={true} />
 
       <button
         onClick={() => setIsOpen(!isOpen)}

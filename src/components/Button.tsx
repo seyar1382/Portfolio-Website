@@ -1,0 +1,29 @@
+import clsx from "clsx";
+import { BsArrowRight } from "react-icons/bs";
+
+interface ButtonProps {
+  text: string;
+  hidden: boolean;
+}
+
+function Button({ text, hidden }: ButtonProps) {
+  const className = clsx(
+    hidden
+      ? "hidden md:flex md:items-center"
+      : "md:px-[clamp(1rem,5vw,5rem)] flexBox",
+    "group isolate before-btn bg-primary transition-colors gap-1 duration-300 overflow-hidden text-background relative rounded-md text-[14px] px-4 py-2 ",
+  );
+  return (
+    <a href="#projects" className={className}>
+      <span className="relative z-10 transition-colors duration-300 group-hover:text-primary">
+        {text}
+      </span>
+      {/* rotate the arrow 90 degrees on hover */}
+      <span className="relative z-10 transition-all duration-300 group-hover:text-primary group-hover:rotate-90">
+        <BsArrowRight />
+      </span>
+    </a>
+  );
+}
+
+export default Button;

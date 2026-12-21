@@ -40,6 +40,9 @@ body {
   .flexBox {
     @apply flex justify-center items-center;
   }
+  .before-btn {
+    @apply before:absolute before:h-full before:w-0 before:bg-surface-elevated before:inset-0 hover:before:w-full before:transition-all before:duration-300;
+  }
 }
 
 .slide {

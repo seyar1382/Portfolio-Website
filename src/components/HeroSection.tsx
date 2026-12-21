@@ -1,5 +1,5 @@
 import profile from "../assets/profile.png";
-import { BsArrowDown } from "react-icons/bs";
+import Button from "./Button";
 
 function HeroSection() {
   const words = [
@@ -15,8 +15,8 @@ function HeroSection() {
   return (
     <section id="home" className="h-screen pt-10 overflow-hidden">
       <div className="text-primary mb-2.5 text-[14px]">Software Developer</div>
-      <div className="flexBox flex-col h-full gap-10 sm:flex-row">
-        <div className="h-full w-full flex flex-col gap-5 justify-center items-start">
+      <div className="flexBox flex-col gap-10 sm:flex-row">
+        <div className="w-full flex flex-col gap-5 justify-center items-start">
           <h1 className="text-heading text-[clamp(1.5rem,5vw,5rem)] flex flex-col">
             <span>
               Shaping{" "}
@@ -31,25 +31,18 @@ function HeroSection() {
             <span>into Real Projects</span>
             <span>that Deliver Results</span>
           </h1>
-          <p className="text-text text-sm">
+          <p className="text-text text-[clamp(.7rem,3vw,2rem)]">
             I create beautiful, functional websites that help businesses stand
             out in the digital landscape.
           </p>
-          <a
-            href="#projects"
-            className="group isolate before:absolute before:h-full before:w-0 before:bg-surface before:inset-0 hover:before:w-full before:transition-width before:duration-300 bg-primary flexBox transition-colors gap-1 duration-300 overflow-hidden text-background relative rounded-md text-[14px] px-4 py-2"
-          >
-            <span className="relative z-10 transition-colors duration-300 group-hover:text-primary">
-              See My Work
-            </span>
-            {/* rotate the arrow 360 degrees on hover */}
-            <span className="relative z-10 transition-all duration-300 group-hover:text-primary group-hover:rotate-360">
-              <BsArrowDown />
-            </span>
-          </a>
+          <Button text="See My Work" hidden={false} />
         </div>
-        <div className="flex">
-          <img className="w-70" src={profile} alt="My portrait." />
+        <div className="flexBox w-[80%]">
+          <img
+            className="size-[clamp(20rem,30vw,100rem)] object-cover"
+            src={profile}
+            alt="My portrait."
+          />
         </div>
       </div>
     </section>
