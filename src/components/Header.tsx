@@ -27,7 +27,7 @@ export default function Header() {
       <nav className="hidden md:flex">
         <ul className="flex gap-5 lg:gap-10">{navbarElements}</ul>
       </nav>
-      <Button text="Contact" hidden={true} />
+      <Button text="Contact" hidden={true} section="contact" />
 
       <button
         onClick={() => setIsOpen(!isOpen)}

@@ -86,3 +86,18 @@ body {
     transform: translateY(-87.5%);
   }
 }
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(-12px) rotate(2deg);
+  }
+}
+
+.float-animation {
+  animation: float 8s ease-in-out infinite;
+}

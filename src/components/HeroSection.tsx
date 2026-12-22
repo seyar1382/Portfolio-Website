@@ -12,6 +12,32 @@ function HeroSection() {
       { y: 0, opacity: 1, stagger: 0.2, duration: 1, ease: "power2.inOut" },
     );
   });
+  useGSAP(() => {
+    const tl = gsap.timeline();
+
+    tl.fromTo(
+      ".bg-image",
+      { y: 50, opacity: 0 },
+      {
+        y: 0,
+        opacity: 1,
+        duration: 1,
+        ease: "power2.out",
+      },
+    );
+
+    tl.fromTo(
+      ".profile-image",
+      { x: 60, opacity: 0 },
+      {
+        x: 0,
+        opacity: 1,
+        duration: 1,
+        ease: "power2.inOut",
+      },
+      "-=0.5",
+    );
+  });
   const words = [
     "Designes",
     "Ideas",
@@ -41,23 +67,32 @@ function HeroSection() {
             <span className="stagger">into Real Projects</span>
             <span className="stagger">that Deliver Results</span>
           </h1>
-          <p className="text-text text-[clamp(.7rem,3vw,2rem)]">
+          <p className="text-text text-[clamp(.7rem,3vw,2rem)] w-2xs md:w-full">
             I create beautiful, functional websites that help businesses stand
             out in the digital landscape.
           </p>
-          <Button text="See My Work" hidden={false} />
+          <Button text="See My Work" hidden={false} section="projects" />
         </div>
-        <div className="flexBox w-[80%]">
-          <img
-            src={backgroundImage}
-            alt="abstract background image"
-            className="absolute size-[clamp(20rem,35vw,100rem)] -z-1"
-          />
-          <img
-            className="size-[clamp(20rem,30vw,100rem)] object-cover hover:-translate-x-2.5 transition-transform duration-600 rounded-full"
-            src={profile}
-            alt="My portrait."
-          />
+        <div className="flexBox w-[80%] group">
+          {/* GSAP entrance animation */}
+          <div className="bg-image absolute -z-1">
+            {/* Continous floating animation */}
+            <div className="float-animation">
+              {/* hover animation */}
+              <img
+                src={backgroundImage}
+                alt=""
+                className="size-[clamp(20rem,32vw,100rem)] transition-transform duration-600 group-hover:scale-105 group-hover:rotate-2 float-animation"
+              />
+            </div>
+          </div>
+          <div className="profile-image">
+            <img
+              className="size-[clamp(20rem,30vw,100rem)] object-cover group-hover:-translate-x-2.5 transition-transform duration-600 rounded-full"
+              src={profile}
+              alt="My portrait."
+            />
+          </div>
         </div>
       </div>
     </section>

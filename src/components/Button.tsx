@@ -4,9 +4,10 @@ import { BsArrowDown, BsArrowRight } from "react-icons/bs";
 interface ButtonProps {
   text: string;
   hidden: boolean;
+  section: string;
 }
 
-function Button({ text, hidden }: ButtonProps) {
+function Button({ text, hidden, section }: ButtonProps) {
   const className = clsx(
     hidden
       ? "hidden md:flex md:items-center"
@@ -14,7 +15,7 @@ function Button({ text, hidden }: ButtonProps) {
     "group isolate before-btn bg-primary transition-colors gap-1 duration-300 overflow-hidden text-background font-medium relative rounded-md text-[14px] px-4 py-2 ",
   );
   return (
-    <a href="#projects" className={className}>
+    <a href={`#${section}`} className={className}>
       <span className="relative z-10 transition-colors duration-300 group-hover:text-primary">
         {text}
       </span>
