@@ -11,7 +11,7 @@ function Button({ text, hidden }: ButtonProps) {
     hidden
       ? "hidden md:flex md:items-center"
       : "md:px-[clamp(1rem,5vw,5rem)] flexBox",
-    "group isolate before-btn bg-primary transition-colors gap-1 duration-300 overflow-hidden text-background relative rounded-md text-[14px] px-4 py-2 ",
+    "group isolate before-btn bg-primary transition-colors gap-1 duration-300 overflow-hidden text-background font-medium relative rounded-md text-[14px] px-4 py-2 ",
   );
   return (
     <a href="#projects" className={className}>

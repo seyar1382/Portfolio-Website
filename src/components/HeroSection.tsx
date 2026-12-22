@@ -1,4 +1,5 @@
 import profile from "../assets/profile.png";
+import backgroundImage from "../assets/Firefly.png";
 import Button from "./Button";
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
@@ -36,7 +37,7 @@ function HeroSection() {
                   ))}
                 </span>
               </span>
-            </span>{" "}
+            </span>
             <span className="stagger">into Real Projects</span>
             <span className="stagger">that Deliver Results</span>
           </h1>
@@ -48,7 +49,12 @@ function HeroSection() {
         </div>
         <div className="flexBox w-[80%]">
           <img
-            className="size-[clamp(20rem,30vw,100rem)] object-cover"
+            src={backgroundImage}
+            alt="abstract background image"
+            className="absolute size-[clamp(20rem,35vw,100rem)] -z-1"
+          />
+          <img
+            className="size-[clamp(20rem,30vw,100rem)] object-cover hover:-translate-x-2.5 transition-transform duration-600 rounded-full"
             src={profile}
             alt="My portrait."
           />
