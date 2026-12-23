@@ -1,14 +1,27 @@
 import { useState } from "react";
 import { FiX, FiMenu } from "react-icons/fi";
 import Button from "./Button";
+import { useGSAP } from "@gsap/react";
+import gsap from "gsap";
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
 
+  useGSAP(() => {
+    gsap.fromTo(
+      ".nav-entrance",
+      { y: -50, opacity: 0 },
+      { y: 0, opacity: 1, stagger: 0.1, duration: 0.5 },
+    );
+  });
+
   const navTexts = ["Home", "About", "Projects", "Services"];
   const navbarElements = navTexts.map((text) => (
     <li key={text}>
-      <a className="relative underlineNav" href={`#${text.toLowerCase()}`}>
+      <a
+        className="relative underlineNav nav-entrance"
+        href={`#${text.toLowerCase()}`}
+      >
         {text}
       </a>
       <span className="hover-navLink"></span>
@@ -18,7 +31,7 @@ export default function Header() {
     <header className="bg-background flex fixed z-20 justify-between items-center px-5 md:px-10 lg:px-15 h-20 w-full py-[clamp(1rem,5vw,3rem)]">
       <a
         href="#home"
-        className="text-[clamp(1rem,4vw,2.5rem)] text-heading hover:scale-105 transition-transform duration-300"
+        className="text-[clamp(1rem,4vw,2.5rem)] text-heading hover:scale-105 transition-transform duration-300 nav-entrance"
       >
         MS{" "}
         <span className="text-primary text-[clamp(.5rem,3.5vw,2rem)]">|</span>{" "}

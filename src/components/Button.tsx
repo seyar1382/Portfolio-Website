@@ -10,9 +10,9 @@ interface ButtonProps {
 function Button({ text, hidden, section }: ButtonProps) {
   const className = clsx(
     hidden
-      ? "hidden md:flex md:items-center"
-      : "md:px-[clamp(1rem,5vw,5rem)] flexBox",
-    "group isolate before-btn bg-primary transition-colors gap-1 duration-300 overflow-hidden text-background font-medium relative rounded-md text-[14px] px-4 py-2 ",
+      ? "hidden md:flex md:items-center nav-entrance"
+      : "md:px-[clamp(1rem,5vw,5rem)] fade-up flexBox md:py-4 md:mt-5",
+    "group isolate before-btn bg-primary transition-colors gap-1 duration-300 overflow-hidden text-background font-medium relative rounded-md text-[14px] px-4 py-2",
   );
   return (
     <a href={`#${section}`} className={className}>

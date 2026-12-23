@@ -6,37 +6,39 @@ import gsap from "gsap";
 
 function HeroSection() {
   useGSAP(() => {
-    gsap.fromTo(
-      ".stagger",
-      { y: 50, opacity: 0 },
-      { y: 0, opacity: 1, stagger: 0.2, duration: 1, ease: "power2.inOut" },
-    );
-  });
-  useGSAP(() => {
-    const tl = gsap.timeline();
+    const tl = gsap.timeline({
+      defaults: { ease: "power2.inOut", opacity: 1 },
+    });
 
     tl.fromTo(
-      ".bg-image",
+      ".stagger",
       { y: 50, opacity: 0 },
       {
         y: 0,
-        opacity: 1,
-        duration: 1,
-        ease: "power2.out",
+        stagger: 0.2,
+        duration: 0.7,
+        delay: 0.5,
       },
-    );
-
-    tl.fromTo(
-      ".profile-image",
-      { x: 60, opacity: 0 },
-      {
-        x: 0,
-        opacity: 1,
-        duration: 1,
-        ease: "power2.inOut",
-      },
-      "-=0.5",
-    );
+    )
+      .fromTo(
+        ".fade-up",
+        { y: 50, opacity: 0 },
+        {
+          y: 0,
+          stagger: 0.15,
+          duration: 0.6,
+        },
+        "-=.4",
+      )
+      .fromTo(
+        ".profile-image",
+        { x: 60, opacity: 0 },
+        {
+          x: 0,
+          duration: 0.8,
+        },
+        "-=.8",
+      );
   });
   const words = [
     "Designes",
@@ -49,7 +51,7 @@ function HeroSection() {
     "Code",
   ];
   return (
-    <section className="h-screen pt-10 overflow-hidden">
+    <section className="h-screen pt-10 lg:pt-15 overflow-hidden">
       <div className="text-primary mb-2.5 text-[14px]">Software Developer</div>
       <div className="flexBox flex-col gap-10 sm:flex-row">
         <div className="w-full flex flex-col gap-5 justify-center items-start">
@@ -67,7 +69,7 @@ function HeroSection() {
             <span className="stagger">into Real Projects</span>
             <span className="stagger">that Deliver Results</span>
           </h1>
-          <p className="text-text text-[clamp(.7rem,3vw,2rem)] w-2xs md:w-full">
+          <p className="text-text text-[clamp(.7rem,3vw,2rem)] w-2xs md:w-full fade-up">
             I create beautiful, functional websites that help businesses stand
             out in the digital landscape.
           </p>
@@ -75,7 +77,7 @@ function HeroSection() {
         </div>
         <div className="flexBox w-[80%] group">
           {/* GSAP entrance animation */}
-          <div className="bg-image absolute -z-1">
+          <div className="fade-up absolute -z-1">
             {/* Continous floating animation */}
             <div className="float-animation">
               {/* hover animation */}
