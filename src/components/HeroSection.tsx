@@ -17,7 +17,7 @@ function HeroSection() {
         y: 0,
         stagger: 0.2,
         duration: 0.7,
-        delay: 0.5,
+        delay: 0.3,
       },
     )
       .fromTo(
@@ -51,11 +51,11 @@ function HeroSection() {
     "Code",
   ];
   return (
-    <section className="h-screen pt-10 lg:pt-15 overflow-hidden">
+    <section className="min-h-screen pt-10 lg:pt-15 overflow-hidden">
       <div className="text-primary mb-2.5 text-[14px]">Software Developer</div>
       <div className="flexBox flex-col gap-10 sm:flex-row">
         <div className="w-full flex flex-col gap-5 justify-center items-start">
-          <h1 className="text-heading text-[clamp(1.5rem,5vw,5rem)] flex flex-col">
+          <h1 className="text-heading text-[clamp(1.5rem,5vw,4rem)] flex flex-col">
             <span className="stagger">
               Shaping{" "}
               <span className="text-primary slide">
@@ -69,9 +69,10 @@ function HeroSection() {
             <span className="stagger">into Real Projects</span>
             <span className="stagger">that Deliver Results</span>
           </h1>
-          <p className="text-text text-[clamp(.7rem,3vw,2rem)] w-2xs md:w-full fade-up">
-            I create beautiful, functional websites that help businesses stand
-            out in the digital landscape.
+          <p className="text-text text-[clamp(.7rem,3vw,1.25rem)] w-85 md:w-full fade-up">
+            Hi! I am Seyar, a passionate software developer who creates
+            beautiful, functional websites that help businesses stand out in the
+            digital landscape.
           </p>
           <Button text="See My Work" hidden={false} section="projects" />
         </div>

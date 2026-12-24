@@ -31,14 +31,14 @@ export default function Header() {
     <header className="bg-background flex fixed z-20 justify-between items-center px-5 md:px-10 lg:px-15 h-20 w-full py-[clamp(1rem,5vw,3rem)]">
       <a
         href="#home"
-        className="text-[clamp(1rem,4vw,2.5rem)] text-heading hover:scale-105 transition-transform duration-300 nav-entrance"
+        className="text-[clamp(1rem,4vw,2rem)] text-heading  nav-entrance"
       >
         MS{" "}
         <span className="text-primary text-[clamp(.5rem,3.5vw,2rem)]">|</span>{" "}
         Omari
       </a>
       <nav className="hidden md:flex">
-        <ul className="flex gap-5 lg:gap-10">{navbarElements}</ul>
+        <ul className="flex gap-[clamp(.8rem,5vw,5rem)]">{navbarElements}</ul>
       </nav>
       <Button text="Contact" hidden={true} section="contact" />
 
