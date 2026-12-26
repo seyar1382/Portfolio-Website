@@ -51,7 +51,7 @@ function HeroSection() {
     "Code",
   ];
   return (
-    <section className="min-h-screen pt-10 lg:pt-15 overflow-hidden">
+    <section className="min-h-dvh pt-30 lg:pt-35 overflow-hidden">
       <div className="text-primary mb-2.5 text-[14px]">Software Developer</div>
       <div className="flexBox flex-col gap-10 sm:flex-row">
         <div className="w-full flex flex-col gap-5 justify-center items-start">
@@ -69,7 +69,7 @@ function HeroSection() {
             <span className="stagger">into Real Projects</span>
             <span className="stagger">that Deliver Results</span>
           </h1>
-          <p className="text-text text-[clamp(.7rem,3vw,1.25rem)] w-85 md:w-full fade-up">
+          <p className="text-text text-size w-85 md:w-full fade-up">
             Hi! I am Seyar, a passionate software developer who creates
             beautiful, functional websites that help businesses stand out in the
             digital landscape.

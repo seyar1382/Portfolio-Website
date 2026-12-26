@@ -28,7 +28,7 @@ export default function Header() {
     </li>
   ));
   return (
-    <header className="bg-background flex fixed z-20 justify-between items-center px-5 md:px-10 lg:px-15 h-20 w-full py-[clamp(1rem,5vw,3rem)]">
+    <header className="bg-background flex fixed z-20 justify-between items-center page-padding h-20 w-full py-[clamp(1rem,5vw,3rem)]">
       <a
         href="#home"
         className="text-[clamp(1rem,4vw,2rem)] text-heading  nav-entrance"

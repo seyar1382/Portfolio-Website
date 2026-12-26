@@ -44,7 +44,16 @@ body {
     @apply before:absolute before:h-full before:w-0 before:bg-surface-elevated before:inset-0 hover:before:w-full before:transition-all before:duration-300;
   }
   .info-card-hover {
-    @apply hover:bg-surface transition-colors duration-300 border border-border;
+    @apply hover:bg-surface-elevated transition-colors duration-300 border border-border;
+  }
+  .page-padding {
+    @apply px-[clamp(1rem,4vw,4rem)];
+  }
+  .section-heading-size {
+    @apply text-heading text-[clamp(1.5rem,3.5vw,4rem)];
+  }
+  .text-size {
+    @apply text-[clamp(.7rem,3vw,1.25rem)];
   }
 }
 

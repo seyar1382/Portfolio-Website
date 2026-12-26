@@ -9,7 +9,7 @@ function App() {
   return (
     <>
       <Header />
-      <main className="pt-20 px-[clamp(1rem,4vw,4rem)]">
+      <main className="page-padding">
         <HeroSection />
         <AboutSection />
         <ProjectsSection />
