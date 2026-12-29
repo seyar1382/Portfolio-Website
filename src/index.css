@@ -24,13 +24,27 @@
   --color-error: #f87171;
 }
 
-html {
-  scroll-behavior: smooth;
-}
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
 
-body {
-  font-family: "Inter", sans-serif;
-  width: 100vw;
+  body {
+    font-family: "Inter", sans-serif;
+    width: 100vw;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    color: var(--color-heading);
+  }
+  h2 {
+    @apply text-heading text-[clamp(1.5rem,3.5vw,4rem)];
+  }
+  p {
+    @apply text-[clamp(.7rem,3vw,1.25rem)];
+  }
 }
 
 @layer utilities {
@@ -49,11 +63,11 @@ body {
   .page-padding {
     @apply px-[clamp(1rem,4vw,4rem)];
   }
-  .section-heading-size {
-    @apply text-heading text-[clamp(1.5rem,3.5vw,4rem)];
+  .focus-outline {
+    @apply focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-400;
   }
-  .text-size {
-    @apply text-[clamp(.7rem,3vw,1.25rem)];
+  .link-arrow-hover {
+    @apply transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5;
   }
 }
 

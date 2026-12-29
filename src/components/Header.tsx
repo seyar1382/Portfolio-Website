@@ -29,14 +29,18 @@ export default function Header() {
   ));
   return (
     <header className="bg-background flex fixed z-20 justify-between items-center page-padding h-20 w-full py-[clamp(1rem,5vw,3rem)]">
-      <a
-        href="#home"
-        className="text-[clamp(1rem,4vw,2rem)] text-heading  nav-entrance"
-      >
-        MS{" "}
-        <span className="text-primary text-[clamp(.5rem,3.5vw,2rem)]">|</span>{" "}
-        Omari
-      </a>
+      <div className="nav-entrance">
+        <a
+          href="#home"
+          className="text-[clamp(1rem,4vw,2rem)] inline-block text-heading hover:scale-105 transition-transform duration-300 ease-in-out motion-reduce:transition-none"
+        >
+          MS{" "}
+          <span className="text-primary text-[clamp(.5rem,3.5vw,1.8rem)]">
+            |
+          </span>{" "}
+          Omari
+        </a>
+      </div>
       <nav className="hidden md:flex">
         <ul className="flex gap-[clamp(.8rem,5vw,5rem)]">{navbarElements}</ul>
       </nav>

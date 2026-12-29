@@ -1,7 +1,9 @@
-import { FiBookOpen, FiCode, FiTrendingUp } from "react-icons/fi";
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import InfoCard from "./InfoCard";
+import { info } from "../../data/info";
+import type { Info } from "../../types";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -71,42 +73,9 @@ function AboutSection() {
         </div>
 
         <div className="flex gap-4 flex-col">
-          <div className="p-2.5 md:p-5 rounded-xl info-card-hover about-card bg-surface">
-            <div className="flex items-center gap-2 mb-2">
-              <div className="bg-cyan-400/10 p-2 rounded-md">
-                <FiBookOpen className="text-cyan-400" />
-              </div>
-              <h3 className="text-xl">Education</h3>
-            </div>
-            <p className="text-muted">
-              BEng (Hons) Software Engineering (Year 1)
-            </p>
-          </div>
-
-          <div className="p-2.5 md:p-5 rounded-lg info-card-hover about-card bg-surface">
-            <div className="flex items-center gap-2 mb-2">
-              <div className="bg-emerald-400/10 p-2 rounded-md">
-                <FiCode className="text-emerald-400" />
-              </div>
-              <h3 className="text-xl">Development</h3>
-            </div>
-            <p className="text-muted">
-              Interested in frontend and full-stack web development.
-            </p>
-          </div>
-
-          <div className="p-2.5 md:p-5 rounded-lg info-card-hover about-card bg-surface">
-            <div className="flex items-center gap-2 mb-2">
-              <div className="bg-violet-400/10 p-2 rounded-md">
-                <FiTrendingUp className="text-violet-400" />
-              </div>
-              <h3 className="text-xl">Mindset</h3>
-            </div>
-            <p className="text-muted">
-              Continuous learning, problem-solving and building practical
-              solutions.
-            </p>
-          </div>
+          {info.map((item: Info) => (
+            <InfoCard key={item.title} {...item} />
+          ))}
         </div>
       </div>
     </section>

@@ -1,8 +1,8 @@
-import AboutSection from "./components/AboutSection";
+import AboutSection from "./components/About/AboutSection";
 import ContactSection from "./components/ContactSection";
 import Header from "./components/Header";
 import HeroSection from "./components/HeroSection";
-import ProjectsSection from "./components/ProjectsSection";
+import ProjectsSection from "./components/Projects/ProjectsSection";
 import ServicesSection from "./components/ServicesSection";
 
 function App() {
