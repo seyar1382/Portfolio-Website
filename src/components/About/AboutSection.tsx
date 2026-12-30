@@ -2,6 +2,7 @@ import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import InfoCard from "./InfoCard";
+import SectionTitle from "../SectionTitle";
 import { info } from "../../data/info";
 import type { Info } from "../../types";
 
@@ -48,14 +49,9 @@ function AboutSection() {
   }, []);
   return (
     <section id="about" className="min-h-screen py-16 scroll-mt-16">
-      <div className="max-w-7xl mb-2.5 ">
-        <p className="text-primary text-xs mb-5 about-heading">
-          GET TO KNOW ME
-        </p>
-        <h2 className="section-heading-size about-heading">About Me</h2>
-      </div>
+      <SectionTitle eyebrow="GET TO KNOW ME" title="About Me" />
 
-      <div className="grid grid-cols-1 md:grid-cols-[1.3fr_1fr] gap-12 py-2.5 leading-relaxed">
+      <div className="grid grid-cols-1 md:grid-cols-[1.3fr_1fr] gap-12 leading-relaxed">
         <div className="flex flex-col gap-2 text-size lg:max-w-[90%] about-intro">
           <p>
             I'm a Software Engineering student passionate about building useful,

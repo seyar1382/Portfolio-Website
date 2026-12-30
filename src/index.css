@@ -40,7 +40,10 @@
     color: var(--color-heading);
   }
   h2 {
-    @apply text-heading text-[clamp(1.5rem,3.5vw,4rem)];
+    @apply text-[clamp(1.5rem,3.3vw,4rem)];
+  }
+  h3 {
+    @apply text-[clamp(1rem,1.8vw,2rem)];
   }
   p {
     @apply text-[clamp(.7rem,3vw,1.25rem)];

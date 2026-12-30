@@ -11,18 +11,20 @@ function ProjectCard({ project }: { project: Project }) {
     </span>
   ));
   return (
-    <div className="flex flex-col gap-3 p-4 rounded-2xl shadow-md bg-surface transition-colors duration-300 hover:bg-surface-elevated project-card">
-      <div className="overflow-hidden rounded-2xl w-full h-50 md:h-62.5 lg:h-50 xl:h-62.5">
-        <img
-          className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
-          src={project.image}
-          alt="Project"
-        />
-      </div>
-      <div className="project-card-content">
-        <h3 className="mb-2">{project.title}</h3>
-        <p className="project-card-description">{project.description}</p>
-        <div className="flex flex-wrap mt-2 gap-2">{projectTechs}</div>
+    <div className="flex justify-between flex-col gap-3 p-4 rounded-2xl shadow-md bg-surface transition-colors duration-300 hover:bg-surface-elevated project-card">
+      <div>
+        <div className="overflow-hidden rounded-2xl w-full h-50 md:h-62.5 lg:h-50 xl:h-62.5">
+          <img
+            className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
+            src={project.image}
+            alt="Project"
+          />
+        </div>
+        <div className="mt-5">
+          <h3 className="mb-2">{project.title}</h3>
+          <p className="project-card-description">{project.description}</p>
+          <div className="flex flex-wrap mt-2 gap-2">{projectTechs}</div>
+        </div>
       </div>
       <div className="flex gap-4 mt-3">
         {project.liveDemoLink && (
@@ -43,7 +45,7 @@ function ProjectCard({ project }: { project: Project }) {
           className="group flexBox gap-1 text-primary hover:text-primary-hover transition-colors duration-300 focus-ouline"
         >
           <FiGithub className="inline-block" />
-          GitHub
+          Repository
           <FiArrowUpRight className="inline-block link-arrow-hover" />
         </a>
       </div>

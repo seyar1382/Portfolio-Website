@@ -1,4 +1,5 @@
 import ProjectCard from "./ProjectCard";
+import SectionTitle from "../SectionTitle";
 import { FiGithub, FiArrowUpRight } from "react-icons/fi";
 
 import { projects } from "../../data/projects";
@@ -7,7 +8,7 @@ import type { Project } from "../../types";
 function ProjectsSection() {
   return (
     <section id="projects" className="min-h-screen scroll-mt-16 py-16">
-      <h2 className="mb-10">My Projects</h2>
+      <SectionTitle eyebrow="WHAT I'VE BUILT" title="My Projects" />
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
         {projects.map((project: Project) => (
           <ProjectCard key={project.id} project={project} />
