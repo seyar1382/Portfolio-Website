@@ -49,7 +49,12 @@ function AboutSection() {
   }, []);
   return (
     <section id="about" className="min-h-screen py-16 scroll-mt-16">
-      <SectionTitle eyebrow="GET TO KNOW ME" title="About Me" />
+      <SectionTitle
+        eyebrow="GET TO KNOW ME"
+        title="About Me"
+        eyebrowClassName="about-heading"
+        titleClassName="about-heading"
+      />
 
       <div className="grid grid-cols-1 md:grid-cols-[1.3fr_1fr] gap-12 leading-relaxed">
         <div className="flex flex-col gap-2 text-size lg:max-w-[90%] about-intro">

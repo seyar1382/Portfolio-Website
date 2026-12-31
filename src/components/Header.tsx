@@ -19,7 +19,7 @@ export default function Header() {
   const navbarElements = navTexts.map((text) => (
     <li key={text}>
       <a
-        className="relative underlineNav nav-entrance"
+        className="relative underlineNav nav-entrance focus-outline"
         href={`#${text.toLowerCase()}`}
       >
         {text}
@@ -32,7 +32,7 @@ export default function Header() {
       <div className="nav-entrance">
         <a
           href="#home"
-          className="text-[clamp(1rem,4vw,2rem)] inline-block text-heading hover:scale-105 transition-transform duration-300 ease-in-out motion-reduce:transition-none"
+          className="text-[clamp(1rem,4vw,2rem)] inline-block text-heading hover:scale-105 transition-transform duration-300 ease-in-out motion-reduce:transition-none focus-outline"
         >
           MS{" "}
           <span className="text-primary text-[clamp(.5rem,3.5vw,1.8rem)]">
@@ -50,7 +50,7 @@ export default function Header() {
         onClick={() => setIsOpen(!isOpen)}
         aria-expanded={isOpen}
         aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"}
-        className="relative text-2xl z-50 cursor-pointer md:hidden"
+        className="relative text-2xl z-50 cursor-pointer md:hidden focus-outline"
       >
         {isOpen ? <FiX className="z-50" /> : <FiMenu />}
       </button>
@@ -77,7 +77,7 @@ export default function Header() {
                   key={text}
                 >
                   <a
-                    className="relative underlineNav"
+                    className="relative underlineNav focus-outline"
                     onClick={() => setIsOpen(false)}
                     href={`#${text.toLowerCase()}`}
                   >

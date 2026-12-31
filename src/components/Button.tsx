@@ -12,7 +12,7 @@ function Button({ text, hidden, section }: ButtonProps) {
     hidden
       ? "hidden md:flex md:items-center nav-entrance"
       : "md:px-[clamp(1rem,5vw,2rem)] fade-up flexBox md:py-3 md:mt-5 md:text-[20px]",
-    "group isolate before-btn bg-primary transition-colors gap-1 duration-300 overflow-hidden text-background font-medium relative rounded-md text-[14px] px-4 py-2",
+    "group focus-outline focus-visible:outline-offset-2 isolate before-btn bg-primary transition-colors gap-1 duration-300 overflow-hidden text-background font-medium relative rounded-md text-[14px] px-4 py-2",
   );
   return (
     <a href={`#${section}`} className={className}>

@@ -67,10 +67,13 @@
     @apply px-[clamp(1rem,4vw,4rem)];
   }
   .focus-outline {
-    @apply focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-400;
+    @apply outline-0 focus-visible:outline-1 focus-visible:outline-primary;
   }
   .link-arrow-hover {
     @apply transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5;
+  }
+  .form-inputs {
+    @apply bg-surface-elevated p-2 rounded-xl my-2;
   }
 }
 

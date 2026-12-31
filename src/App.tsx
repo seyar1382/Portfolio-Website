@@ -1,5 +1,6 @@
 import AboutSection from "./components/About/AboutSection";
 import ContactSection from "./components/ContactSection";
+import Footer from "./components/Footer";
 import Header from "./components/Header";
 import HeroSection from "./components/HeroSection";
 import ProjectsSection from "./components/Projects/ProjectsSection";
@@ -16,7 +17,7 @@ function App() {
         <ServicesSection />
         <ContactSection />
       </main>
-      <footer></footer>
+      <Footer />
     </>
   );
 }

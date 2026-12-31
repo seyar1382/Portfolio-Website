@@ -22,7 +22,7 @@ function ProjectCard({ project }: { project: Project }) {
         </div>
         <div className="mt-5">
           <h3 className="mb-2">{project.title}</h3>
-          <p className="project-card-description">{project.description}</p>
+          <p>{project.description}</p>
           <div className="flex flex-wrap mt-2 gap-2">{projectTechs}</div>
         </div>
       </div>
@@ -32,7 +32,7 @@ function ProjectCard({ project }: { project: Project }) {
             href={project.liveDemoLink}
             target="_blank"
             rel="noopener noreferrer"
-            className="group flexBox gap-1 text-muted hover:text-text transition-colors duration-300 focus-ouline"
+            className="group flexBox gap-1 text-muted hover:text-text transition-colors duration-300 focus-outline"
           >
             Live Demo
             <FiArrowUpRight className="inline-block mr-1 link-arrow-hover" />
@@ -42,7 +42,7 @@ function ProjectCard({ project }: { project: Project }) {
           href={project.githubLink}
           target="_blank"
           rel="noopener noreferrer"
-          className="group flexBox gap-1 text-primary hover:text-primary-hover transition-colors duration-300 focus-ouline"
+          className="group flexBox gap-1 text-primary hover:text-primary-hover transition-colors duration-300 focus-outline"
         >
           <FiGithub className="inline-block" />
           Repository

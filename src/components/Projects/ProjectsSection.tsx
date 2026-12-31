@@ -8,7 +8,12 @@ import type { Project } from "../../types";
 function ProjectsSection() {
   return (
     <section id="projects" className="min-h-screen scroll-mt-16 py-16">
-      <SectionTitle eyebrow="WHAT I'VE BUILT" title="My Projects" />
+      <SectionTitle
+        eyebrow="WHAT I'VE BUILT"
+        title="My Projects"
+        eyebrowClassName="projects-eyebrow"
+        titleClassName="projects-title"
+      />
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
         {projects.map((project: Project) => (
           <ProjectCard key={project.id} project={project} />
@@ -20,7 +25,7 @@ function ProjectsSection() {
           href="https://github.com/seyar1382"
           target="_blank"
           rel="noopener noreferrer"
-          className="group mt-2 focus-outline bg-primary px-5 py-2 rounded-lg transition-colors duration-300 hover:bg-primary-hover text-background flexBox gap-1"
+          className="group mt-2 focus-outline focus-visible:outline-offset-4 bg-primary px-5 py-2 rounded-lg transition-colors duration-300 hover:bg-primary-hover text-background flexBox gap-1"
         >
           <FiGithub className="inline-block" />
           Explore more on GitHub
