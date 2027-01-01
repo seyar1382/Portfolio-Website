@@ -84,13 +84,13 @@ function HeroSection() {
               <img
                 src={backgroundImage}
                 alt=""
-                className="size-[clamp(20rem,32vw,100rem)] transition-transform duration-600 group-hover:scale-105 group-hover:rotate-2 float-animation"
+                className="size-[clamp(20rem,32vw,30rem)] transition-transform duration-600 group-hover:scale-105 group-hover:rotate-2 float-animation"
               />
             </div>
           </div>
           <div className="profile-image">
             <img
-              className="size-[clamp(20rem,30vw,100rem)] object-cover group-hover:-translate-x-2.5 transition-transform duration-600 rounded-full"
+              className="size-[clamp(20rem,30vw,30rem)] object-cover group-hover:-translate-x-2.5 transition-transform duration-600 rounded-full"
               src={profile}
               alt="My portrait."
             />

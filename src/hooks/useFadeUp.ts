@@ -14,7 +14,7 @@ export function useFadeUp() {
         y: 25,
         autoAlpha: 0,
         duration: 0.6,
-        stagger: 0.3,
+        stagger: 0.2,
         ease: "power2.out",
         scrollTrigger: {
           trigger: container.current,

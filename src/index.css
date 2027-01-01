@@ -78,6 +78,9 @@
   .form-inputs {
     @apply bg-surface-elevated p-2 rounded-xl my-2;
   }
+  .skill-card-hover {
+    @apply before:absolute before:h-0 before:w-full before:bg-surface-elevated before:bottom-0 hover:before:h-full before:transition-all before:duration-300;
+  }
 }
 
 .slide {

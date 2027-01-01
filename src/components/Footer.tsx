@@ -3,7 +3,7 @@ import { FiArrowUp, FiGithub, FiLinkedin, FiMail } from "react-icons/fi";
 function Footer() {
   return (
     <footer className="mt-16 border-t border-border bg-surface">
-      <div className="page-padding max-w-7xl py-10 md:py-12">
+      <div className="page-padding py-10 md:py-12">
         <div className="flex flex-col gap-8 sm:flex-row justify-between">
           <div>
             <span className="inline-block text-[clamp(1rem,4vw,2rem)] text-heading motion-reduce:transition-none">

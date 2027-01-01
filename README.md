@@ -1,75 +1,58 @@
-# React + TypeScript + Vite
+# Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive portfolio website showcasing my background, projects, frontend skills, and contact information. Built with React and TypeScript, with GSAP animations and a Formspree-powered contact form.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Responsive layout with navigation links to each page section
+- Hero, About, Projects, Skills, and Contact sections
+- Reusable components for section titles, project cards, and skill cards
+- Project cards with technology lists and links to demos or repositories
+- Scroll-triggered animations powered by GSAP
+- Contact form with submission feedback and browser-side validation
+- Social links and accessible focus states
 
-## React Compiler
+## Built With
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- GSAP and ScrollTrigger
+- React Icons
+- Formspree
 
-## Expanding the ESLint configuration
+## What I Learned
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- Learned TypeScript features such as type alias, interface, and unions
+- Building reusable, typed React components and passing data through props
+- Learned about custom hooks, and created my first ever custom hook
+- Organizing a site into focused sections and keeping repeated content data-driven
+- Adding scroll-based animation with GSAP and ScrollTrigger
+- Stregnthened my Tailwind CSS skills to build responsive layouts
+- Managing form submission states and validation with Formspree
+- Improving usability with semantic elements, accessible labels, and keyboard focus styles
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Run Locally
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+You'll need Node.js and npm installed.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+1. Clone the repository and move into the project directory.
+2. Install dependencies:
 
-```
+   ```sh
+   npm install
+   ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+3. Start the development server:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+   ```sh
+   npm run dev
+   ```
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+Vite will print the local URL in the terminal.
 
-```
+## Contact
+
+- GitHub: [seyar1382](https://github.com/seyar1382)
+- LinkedIn: [mso2831](https://linkedin.com/in/mso2831/)
