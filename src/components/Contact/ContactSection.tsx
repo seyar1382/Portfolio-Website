@@ -5,8 +5,11 @@ import { contactDetails } from "../../data/info";
 import ContactDetails from "./ContactDetails";
 import type { ContactDetailsProps } from "../../types";
 import { FiArrowUpRight } from "react-icons/fi";
+import { useFadeUp } from "../../hooks/useFadeUp";
 
 function ContactSection() {
+  const container = useFadeUp();
+
   // using Formspree hook to handle form submission
   const [state, handleSubmit] = useForm("mljnvwln");
   // accessing the form through useRef
@@ -20,17 +23,23 @@ function ContactSection() {
 
   return (
     <section
+      ref={container}
       id="contact"
       className="py-16 scroll-mt-16 grid gap-2 md:gap-5 lg:gap-7"
     >
-      <SectionTitle eyebrow="GET IN TOUCH" title="Let's Work Together" />
-      <p>
-        Have a project in mind or an oppurtunity to disscuss? I'd love to hear
+      <SectionTitle
+        eyebrow="GET IN TOUCH"
+        title="Let's Work Together"
+        eyebrowClassName="fade-upwards"
+        titleClassName="fade-upwards"
+      />
+      <p className="fade-upwards">
+        Have a project in mind or an oppurtunity to discuss? I'd love to hear
         from you.
       </p>
       <div className="grid gap-5 md:grid-cols-[1.3fr_1fr]">
-        <div className="flex flex-col gap-2 items-start">
-          <h3 className="mb-2">Let's Connect</h3>
+        <div className="fade-upwards flex flex-col gap-2 items-start">
+          <h3 className="mb-2 text-heading">Let's Connect</h3>
           <p>
             I am open to discussing junior developer opportunities,
             collaborations and intresting projects.
@@ -45,7 +54,7 @@ function ContactSection() {
           <form
             ref={formRef}
             onSubmit={handleSubmit}
-            className="flex flex-col p-4 bg-surface rounded-2xl"
+            className="fade-upwards flex flex-col p-4 bg-surface rounded-2xl"
           >
             <label htmlFor="name">Full Name</label>
             <input

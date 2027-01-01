@@ -1,18 +1,20 @@
 import ProjectCard from "./ProjectCard";
 import SectionTitle from "../SectionTitle";
 import { FiGithub, FiArrowUpRight } from "react-icons/fi";
-
 import { projects } from "../../data/projects";
 import type { Project } from "../../types";
+import { useFadeUp } from "../../hooks/useFadeUp";
 
 function ProjectsSection() {
+  const container = useFadeUp();
+
   return (
-    <section id="projects" className="scroll-mt-16 py-16">
+    <section ref={container} id="projects" className="scroll-mt-16 py-16">
       <SectionTitle
         eyebrow="WHAT I'VE BUILT"
         title="My Projects"
-        eyebrowClassName="projects-eyebrow"
-        titleClassName="projects-title"
+        eyebrowClassName="fade-upwards"
+        titleClassName="fade-upwards"
       />
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
         {projects.map((project: Project) => (

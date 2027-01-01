@@ -55,7 +55,7 @@ function HeroSection() {
       <div className="text-primary mb-2.5 text-[14px]">Software Engineer</div>
       <div className="flexBox flex-col gap-10 sm:flex-row">
         <div className="w-full flex flex-col gap-5 justify-center items-start">
-          <h1 className="text-heading text-[clamp(1.5rem,5vw,4rem)] flex flex-col">
+          <h1 className="text-[clamp(1.5rem,5vw,4rem)] flex flex-col">
             <span className="stagger">
               Shaping{" "}
               <span className="text-primary slide">
@@ -69,7 +69,7 @@ function HeroSection() {
             <span className="stagger">into Real Projects</span>
             <span className="stagger">that Deliver Results</span>
           </h1>
-          <p className="text-text text-size w-85 md:w-full fade-up">
+          <p className="text-size w-85 md:w-full fade-up">
             Hi! I am Seyar, an aspiring software engineer who enjoys turning
             ideas into beautiful, functional and user-friendly web experiences.
           </p>

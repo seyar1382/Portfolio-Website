@@ -2,7 +2,7 @@ import type { Info } from "../../types";
 
 function InfoCard({ title, description, icon: Icon, color }: Info) {
   return (
-    <article className="p-2.5 md:p-5 rounded-xl info-card-hover about-card bg-surface">
+    <article className="p-2.5 md:p-5 rounded-xl info-card-hover fade-upwards bg-surface">
       <div className="flex items-center gap-2 mb-2">
         <div className={`${color.background} p-2 rounded-md`}>
           <Icon className={color.text} />

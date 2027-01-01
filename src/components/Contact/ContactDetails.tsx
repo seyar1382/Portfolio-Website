@@ -1,4 +1,3 @@
-import { FiArrowUpRight } from "react-icons/fi";
 import type { ContactDetailsProps } from "../../types";
 
 function ContactDetails({
@@ -13,14 +12,10 @@ function ContactDetails({
       target="_blank"
       rel="noopener noreferrer"
       aria-label={ariaLabel}
-      className="group flex items-center gap-1 text-muted hover:text-text transition-colors duration-300 focus-outline"
+      className="group flex items-center gap-1 text-muted hover:text-text transition-colors duration-300 focus-outline md:text-lg lg:text-xl"
     >
       <Icon aria-hidden={true} className="inline-block text-primary" />
       {label}
-      <FiArrowUpRight
-        aria-hidden={true}
-        className="inline-block link-arrow-hover"
-      />
     </a>
   );
 }

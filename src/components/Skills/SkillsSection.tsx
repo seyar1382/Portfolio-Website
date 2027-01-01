@@ -1,12 +1,20 @@
 import SectionTitle from "../SectionTitle";
 import SkillsCard from "./SkillsCard";
 import { skills } from "../../data/info";
+import { useFadeUp } from "../../hooks/useFadeUp";
 
 function SkillsSection() {
+  const container = useFadeUp();
+
   return (
-    <section id="skills" className="scroll-mt-16 py-16">
-      <SectionTitle eyebrow="MY TOOLKIT" title="Skills" />
-      <p className="mb-8 max-w-2xl text-muted">
+    <section ref={container} id="skills" className="scroll-mt-16 py-16">
+      <SectionTitle
+        eyebrow="MY TOOLKIT"
+        title="Skills"
+        eyebrowClassName="fade-upwards"
+        titleClassName="fade-upwards"
+      />
+      <p className="mb-8 max-w-2xl fade-upwards">
         The frontend technologies I use to build responsive, accessible web
         experiences.
       </p>

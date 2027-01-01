@@ -11,7 +11,7 @@ function ProjectCard({ project }: { project: Project }) {
     </span>
   ));
   return (
-    <div className="flex justify-between flex-col gap-3 p-4 rounded-2xl shadow-md bg-surface transition-colors duration-300 hover:bg-surface-elevated project-card">
+    <div className="flex fade-upwards justify-between flex-col gap-3 p-4 rounded-2xl shadow-md bg-surface transition-colors duration-300 hover:bg-surface-elevated project-card">
       <div>
         <div className="overflow-hidden rounded-2xl w-full h-50 md:h-62.5 lg:h-50 xl:h-62.5">
           <img

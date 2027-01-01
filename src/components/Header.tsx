@@ -19,12 +19,11 @@ export default function Header() {
   const navbarElements = navTexts.map((text) => (
     <li key={text}>
       <a
-        className="relative underlineNav nav-entrance focus-outline text-text"
+        className="relative underlineNav nav-entrance focus-outline"
         href={`#${text.toLowerCase()}`}
       >
         {text}
       </a>
-      <span className="hover-navLink"></span>
     </li>
   ));
   return (
@@ -72,11 +71,11 @@ export default function Header() {
           <ul className="flex flex-col gap-5 mt-10">
             {["Home", "About", "Projects", "Skills", "Contact"].map((text) => (
               <li
-                className="rounded-sm bg-surface-elevated w-full p-2"
+                className="rounded-sm hover:bg-slate-700 bg-surface-elevated w-full p-2"
                 key={text}
               >
                 <a
-                  className="relative underlineNav focus-outline"
+                  className="relative focus-outline"
                   onClick={() => setIsOpen(false)}
                   href={`#${text.toLowerCase()}`}
                 >

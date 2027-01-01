@@ -32,7 +32,8 @@
   body {
     font-family: "Inter", sans-serif;
     width: 100vw;
-    color: var(--color-muted);
+    color: var(--color-text);
+    background-color: var(--color-background);
   }
   h1,
   h2 {
