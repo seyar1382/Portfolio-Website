@@ -1,4 +1,20 @@
-import { FiBookOpen, FiCode, FiTrendingUp } from "react-icons/fi";
+import {
+  FiBookOpen,
+  FiCode,
+  FiTrendingUp,
+  FiGithub,
+  FiLinkedin,
+  FiMail,
+} from "react-icons/fi";
+
+import {
+  SiCss,
+  SiHtml5,
+  SiJavascript,
+  SiReact,
+  SiTailwindcss,
+  SiTypescript,
+} from "react-icons/si";
 
 export const info = [
   {
@@ -28,5 +44,35 @@ export const info = [
       text: "text-violet-400",
       background: "bg-violet-400/10",
     },
+  },
+];
+
+export const skills = [
+  { name: "HTML5", icon: SiHtml5, color: "#e34f26" },
+  { name: "CSS3", icon: SiCss, color: "#1572b6" },
+  { name: "JavaScript", icon: SiJavascript, color: "#f7df1e" },
+  { name: "TypeScript", icon: SiTypescript, color: "#3178c6" },
+  { name: "React", icon: SiReact, color: "#61dafb" },
+  { name: "Tailwind CSS", icon: SiTailwindcss, color: "#06b6d4" },
+];
+
+export const contactDetails = [
+  {
+    url: "https://github.com/seyar1382/",
+    ariaLabel: "GitHub (opens in a new tab)",
+    icon: FiGithub,
+    label: "GitHub",
+  },
+  {
+    url: "https://linkedin.com/in/mso2831/",
+    ariaLabel: "LinkedIn (opens in a new tab)",
+    icon: FiLinkedin,
+    label: "LinkedIn",
+  },
+  {
+    url: "mailto:mohammadseyaromari@gmail.com",
+    ariaLabel: "Send me an email",
+    icon: FiMail,
+    label: "Email",
   },
 ];

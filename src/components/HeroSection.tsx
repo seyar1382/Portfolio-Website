@@ -52,7 +52,7 @@ function HeroSection() {
   ];
   return (
     <section className="min-h-dvh pt-30 lg:pt-35 overflow-hidden">
-      <div className="text-primary mb-2.5 text-[14px]">Software Developer</div>
+      <div className="text-primary mb-2.5 text-[14px]">Software Engineer</div>
       <div className="flexBox flex-col gap-10 sm:flex-row">
         <div className="w-full flex flex-col gap-5 justify-center items-start">
           <h1 className="text-heading text-[clamp(1.5rem,5vw,4rem)] flex flex-col">
@@ -70,9 +70,8 @@ function HeroSection() {
             <span className="stagger">that Deliver Results</span>
           </h1>
           <p className="text-text text-size w-85 md:w-full fade-up">
-            Hi! I am Seyar, a passionate software developer who creates
-            beautiful, functional websites that help businesses stand out in the
-            digital landscape.
+            Hi! I am Seyar, an aspiring software engineer who enjoys turning
+            ideas into beautiful, functional and user-friendly web experiences.
           </p>
           <Button text="See My Work" hidden={false} section="projects" />
         </div>

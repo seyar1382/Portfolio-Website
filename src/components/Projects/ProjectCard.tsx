@@ -22,7 +22,7 @@ function ProjectCard({ project }: { project: Project }) {
         </div>
         <div className="mt-5">
           <h3 className="mb-2">{project.title}</h3>
-          <p>{project.description}</p>
+          <p className="text-muted">{project.description}</p>
           <div className="flex flex-wrap mt-2 gap-2">{projectTechs}</div>
         </div>
       </div>

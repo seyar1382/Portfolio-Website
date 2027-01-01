@@ -1,3 +1,15 @@
+import type { IconType } from "react-icons";
+
+export interface Info {
+  title: string;
+  description: string;
+  icon: IconType;
+  color: {
+    text: string;
+    background: string;
+  };
+}
+
 export interface Project {
   id: number;
   title: string;
@@ -7,12 +19,16 @@ export interface Project {
   liveDemoLink?: string;
   githubLink: string;
 }
-export interface Info {
-  title: string;
-  description: string;
-  icon: React.ComponentType<React.SVGProps<SVGSVGElement>>;
-  color: {
-    text: string;
-    background: string;
-  };
+
+export interface SkillsCardProps {
+  name: string;
+  icon: IconType;
+  color: string;
+}
+
+export interface ContactDetailsProps {
+  url: string;
+  ariaLabel: string;
+  icon: IconType;
+  label: string;
 }

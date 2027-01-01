@@ -3,8 +3,8 @@ import { FiArrowUp, FiGithub, FiLinkedin, FiMail } from "react-icons/fi";
 function Footer() {
   return (
     <footer className="mt-16 border-t border-border bg-surface">
-      <div className="page-padding mx-auto max-w-7xl py-10 md:py-12">
-        <div className="grid gap-8 sm:grid-cols-2">
+      <div className="page-padding max-w-7xl py-10 md:py-12">
+        <div className="flex flex-col gap-8 sm:flex-row justify-between">
           <div>
             <span className="inline-block text-[clamp(1rem,4vw,2rem)] text-heading motion-reduce:transition-none">
               MS <span className="text-primary">|</span> Omari
@@ -36,7 +36,7 @@ function Footer() {
                 <FiLinkedin aria-hidden="true" size={20} />
               </a>
               <a
-                href="mailto:seyar.omari1382@gmail.com"
+                href="mailto:mohammadseyaromari@gmail.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="LinkedIn (opens in a new tab)"

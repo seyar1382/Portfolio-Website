@@ -7,7 +7,7 @@ import type { Project } from "../../types";
 
 function ProjectsSection() {
   return (
-    <section id="projects" className="min-h-screen scroll-mt-16 py-16">
+    <section id="projects" className="scroll-mt-16 py-16">
       <SectionTitle
         eyebrow="WHAT I'VE BUILT"
         title="My Projects"

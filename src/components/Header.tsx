@@ -15,11 +15,11 @@ export default function Header() {
     );
   });
 
-  const navTexts = ["Home", "About", "Projects", "Services"];
+  const navTexts = ["Home", "About", "Projects", "Skills"];
   const navbarElements = navTexts.map((text) => (
     <li key={text}>
       <a
-        className="relative underlineNav nav-entrance focus-outline"
+        className="relative underlineNav nav-entrance focus-outline text-text"
         href={`#${text.toLowerCase()}`}
       >
         {text}
@@ -70,22 +70,20 @@ export default function Header() {
           transition-transform duration-300 ease-out motion-reduce:transition-none`}
         >
           <ul className="flex flex-col gap-5 mt-10">
-            {["Home", "About", "Projects", "Services", "Contact"].map(
-              (text) => (
-                <li
-                  className="rounded-sm bg-surface-elevated w-full p-2"
-                  key={text}
+            {["Home", "About", "Projects", "Skills", "Contact"].map((text) => (
+              <li
+                className="rounded-sm bg-surface-elevated w-full p-2"
+                key={text}
+              >
+                <a
+                  className="relative underlineNav focus-outline"
+                  onClick={() => setIsOpen(false)}
+                  href={`#${text.toLowerCase()}`}
                 >
-                  <a
-                    className="relative underlineNav focus-outline"
-                    onClick={() => setIsOpen(false)}
-                    href={`#${text.toLowerCase()}`}
-                  >
-                    {text}
-                  </a>
-                </li>
-              ),
-            )}
+                  {text}
+                </a>
+              </li>
+            ))}
           </ul>
         </nav>
       </div>

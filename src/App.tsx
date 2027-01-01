@@ -1,10 +1,10 @@
 import AboutSection from "./components/About/AboutSection";
-import ContactSection from "./components/ContactSection";
+import ContactSection from "./components/Contact/ContactSection";
 import Footer from "./components/Footer";
 import Header from "./components/Header";
 import HeroSection from "./components/HeroSection";
 import ProjectsSection from "./components/Projects/ProjectsSection";
-import ServicesSection from "./components/ServicesSection";
+import SkillsSection from "./components/Skills/SkillsSection";
 
 function App() {
   return (
@@ -14,7 +14,7 @@ function App() {
         <HeroSection />
         <AboutSection />
         <ProjectsSection />
-        <ServicesSection />
+        <SkillsSection />
         <ContactSection />
       </main>
       <Footer />

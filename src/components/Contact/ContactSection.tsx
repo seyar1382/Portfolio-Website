@@ -1,7 +1,10 @@
 import { useForm } from "@formspree/react";
 import { useEffect, useRef } from "react";
-import SectionTitle from "./SectionTitle";
-import { FiArrowUpRight, FiGithub, FiLinkedin, FiMail } from "react-icons/fi";
+import SectionTitle from "../SectionTitle";
+import { contactDetails } from "../../data/info";
+import ContactDetails from "./ContactDetails";
+import type { ContactDetailsProps } from "../../types";
+import { FiArrowUpRight } from "react-icons/fi";
 
 function ContactSection() {
   // using Formspree hook to handle form submission
@@ -33,39 +36,9 @@ function ContactSection() {
             collaborations and intresting projects.
           </p>
           <div className="flex flex-col gap-3 md:gap-5">
-            <a
-              href="https://github.com/seyar1382/"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="GitHub (opens in a new tab)"
-              className="group flex items-center gap-1 hover:text-heading transition-colors duration-300 focus-outline"
-            >
-              <FiGithub className="inline-block text-primary" />
-              GitHub
-              <FiArrowUpRight className="inline-block link-arrow-hover" />
-            </a>
-            <a
-              href="https://linkedin.com/in/mso2831/"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="LinkedIn (opens in a new tab)"
-              className="group flex items-center gap-1 hover:text-heading transition-colors duration-300 focus-outline"
-            >
-              <FiLinkedin className="inline-block text-primary" />
-              LinkedIn
-              <FiArrowUpRight className="inline-block link-arrow-hover" />
-            </a>
-            <a
-              href="https://linkedin.com/in/mso2831/"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Email"
-              className="focus-outline group flex items-center gap-1 hover:text-heading transition-colors duration-300"
-            >
-              <FiMail className="inline-block text-primary" />
-              Email
-              <FiArrowUpRight className="inline-block link-arrow-hover" />
-            </a>
+            {contactDetails.map((contact: ContactDetailsProps) => (
+              <ContactDetails key={contact.ariaLabel} {...contact} />
+            ))}
           </div>
         </div>
         <div className="">
@@ -102,7 +75,7 @@ function ContactSection() {
             <textarea
               name="message"
               id="message"
-              rows={6}
+              rows={5}
               required
               placeholder="Your message"
               minLength={10}
@@ -119,10 +92,12 @@ function ContactSection() {
               <FiArrowUpRight className="inline-block link-arrow-hover" />
             </button>
             {state.succeeded && (
-              <p className="text-success">Message sent successfully!</p>
+              <p role="status" className="text-success mt-2">
+                Message sent successfully!
+              </p>
             )}
             {state.errors && (
-              <p role="alert" className="text-error">
+              <p role="alert" className="text-error mt-2">
                 Something went wrong. Please try again.
               </p>
             )}
